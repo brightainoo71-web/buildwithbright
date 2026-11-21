@@ -540,12 +540,46 @@ h3 { margin: 0 0 0.6rem; font-size: 1.2rem; font-weight: 700; }
 .badge {
   position: absolute;
   top: 1.25rem; right: 1.25rem;
-  padding: 0.28rem 0.7rem;
+  padding: 0.28rem 0.75rem;
   border-radius: 999px;
   color: #422006;
   background: var(--gold);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.badge-active {
+  background: rgba(52, 211, 153, 0.16);
+  color: #34d399;
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  box-shadow: 0 0 12px rgba(52, 211, 153, 0.2);
+}
+.venture-card {
+  display: flex;
+  flex-direction: column;
+}
+.venture-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1.2rem 0 1.5rem;
+}
+.venture-tags span {
+  padding: 0.22rem 0.6rem;
+  color: var(--secondary);
+  background: rgba(var(--secondary-rgb), 0.1);
+  border: 1px solid rgba(var(--secondary-rgb), 0.2);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.venture-actions {
+  margin-top: auto;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border);
+}
+.venture-actions .button {
+  width: 100%;
 }
 .venture-number {
   margin: 0 0 1.5rem !important;
