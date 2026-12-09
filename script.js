@@ -23,6 +23,24 @@ menuToggle.addEventListener('click', () => {
 
 navigationItems.forEach((link) => link.addEventListener('click', closeMenu));
 
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && navLinks.classList.contains('open')) {
+    closeMenu();
+  }
+});
+
+navLinks.addEventListener('click', (event) => {
+  if (event.target === navLinks) {
+    closeMenu();
+  }
+});
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 820 && navLinks.classList.contains('open')) {
+    closeMenu();
+  }
+});
+
 // ═══════════════════════════════════
 // SMOOTH SCROLL
 // ═══════════════════════════════════
@@ -82,16 +100,15 @@ const revealElements = document.querySelectorAll('.reveal');
 
 const revealObserver = new IntersectionObserver(
   (entries) => {
-    entries.forEach((entry, index) => {
+    entries.forEach((entry) => {
       if (entry.isIntersecting) {
-        // stagger animations for cards in a grid
         const parent = entry.target.parentElement;
         const siblings = parent ? parent.querySelectorAll('.reveal') : [];
         let delay = 0;
 
         if (siblings.length > 1) {
           const siblingIndex = Array.from(siblings).indexOf(entry.target);
-          delay = siblingIndex * 80;
+          delay = Math.min(siblingIndex * 60, 240);
         }
 
         setTimeout(() => {
@@ -102,7 +119,7 @@ const revealObserver = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+  { threshold: 0.01, rootMargin: '0px 0px -10px 0px' }
 );
 
 revealElements.forEach((el) => revealObserver.observe(el));
