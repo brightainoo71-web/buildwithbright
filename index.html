@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0c3520" />
+    <meta name="theme-color" content="#080c14" />
     <meta
       name="description"
       content="Portfolio of Ainoo Bright Takyi, BSc IT student and SaaS founder building web, mobile, AI and SaaS products in Ghana."
@@ -11,10 +11,16 @@
     <title>Ainoo Bright Takyi | Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Ambient background glow -->
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
 
     <header class="site-header">
       <nav class="navbar container" aria-label="Primary navigation">
@@ -37,18 +43,19 @@
     </header>
 
     <main>
+      <!-- ═══════════ HERO ═══════════ -->
       <section class="hero" id="home">
         <div class="container hero-layout">
           <div class="hero-content reveal">
-            <p class="eyebrow">Accra, Ghana</p>
-            <h1>Ainoo <em>Bright</em> Takyi</h1>
+            <p class="eyebrow">Welcome to my digital space</p>
+            <h1>Hi, I'm <span class="gradient-text">Ainoo Bright Takyi</span></h1>
             <p class="hero-role">BSc IT Student &bull; SaaS Founder &bull; Web Developer &bull; E-Commerce Brand Owner &bull; Digital Educator</p>
             <p class="hero-copy">
               I build practical software with Python, Django, AI and cloud — from TextBridge, my SMS platform for Ghanaian businesses, to mobile apps and automation workflows. Building in public, from Ghana.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#projects">View my work</a>
-              <a class="button button-secondary" href="#businesses">My ventures</a>
+              <a class="button button-primary" href="#projects">View Projects <span aria-hidden="true">→</span></a>
+              <a class="button button-secondary" href="#businesses">Explore Ventures</a>
             </div>
             <div class="hero-stats">
               <div class="stat">
@@ -68,30 +75,32 @@
           <div class="profile-frame reveal">
             <img class="profile-photo" src="images/Pro pic.png" alt="Ainoo Bright Takyi portrait" />
             <div class="profile-badge">
-              Open to opportunities
+              <span class="pulse-dot"></span> Open to Opportunities
             </div>
           </div>
         </div>
       </section>
 
-      <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Web Development</span><span>Python &amp; Django</span><span>SaaS Products</span><span>Android Apps</span><span>AI Automation</span><span>E-Commerce</span><span>Building in Public</span><span>Web Development</span><span>Python &amp; Django</span><span>SaaS Products</span><span>Android Apps</span><span>AI Automation</span><span>E-Commerce</span><span>Building in Public</span></div></div>
-
+      <!-- ═══════════ ABOUT ═══════════ -->
       <section class="section about-section" id="about">
         <div class="container about-layout">
           <div class="reveal">
-            <p class="section-no">01</p>
-            <h2>About me</h2>
+            <p class="eyebrow">About me</p>
+            <h2>Building digital experiences <span class="gradient-text">with intention.</span></h2>
           </div>
           <div class="about-content reveal">
             <p class="section-copy">I combine software engineering with an entrepreneurial mindset to create web, mobile and SaaS products that are clear, useful, and built to move ideas forward.</p>
             <div class="about-highlights">
               <div class="highlight-item">
+                <span class="highlight-icon">🎯</span>
                 <span>Purpose-driven design</span>
               </div>
               <div class="highlight-item">
+                <span class="highlight-icon">⚡</span>
                 <span>Clean, fast code</span>
               </div>
               <div class="highlight-item">
+                <span class="highlight-icon">📱</span>
                 <span>Mobile-first approach</span>
               </div>
             </div>
@@ -99,162 +108,178 @@
         </div>
       </section>
 
+      <!-- ═══════════ PROJECTS ═══════════ -->
       <section class="section" id="projects">
         <div class="container">
           <div class="section-heading reveal">
-            <p class="section-no">02</p>
-            <h2>Projects</h2>
-            <p>Some of the things I have built. There are more on my GitHub.</p>
+            <p class="eyebrow">Selected work</p>
+            <h2>Featured Projects</h2>
+            <p>Thoughtful interfaces built around usability, responsive design, and polished interaction.</p>
           </div>
           <div class="project-grid">
-            <article class="project-card reveal">
-              <span class="card-number">01</span>
-              <div class="project-main">
-                <h3>CediFlow Expense Tracker</h3>
-                <p>A practical expense tracker for recording spending, monitoring balances, and keeping personal finances clearer.</p>
-                <div class="tags"><span>HTML5</span><span>CSS Grid</span><span>JavaScript</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">₵</div>
+                <span class="card-number">01</span>
               </div>
+              <h3>CediFlow Expense Tracker</h3>
+              <p>A practical expense tracker for recording spending, monitoring balances, and keeping personal finances clearer.</p>
+              <div class="tags"><span>HTML5</span><span>CSS Grid</span><span>JavaScript</span></div>
               <div class="card-links">
-                <a href="https://cediflow.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">&#8599;</span></a>
-                <a href="https://github.com/brightainoo71-web/Expense-Tracker-" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://cediflow.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+                <a href="https://github.com/brightainoo71-web/Expense-Tracker-" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">02</span>
-              <div class="project-main">
-                <h3>E-Commerce Frontend UI</h3>
-                <p>A conversion-conscious storefront interface that puts products, clarity, and mobile shoppers first.</p>
-                <div class="tags"><span>HTML5</span><span>Flexbox</span><span>Responsive UI</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">▣</div>
+                <span class="card-number">02</span>
               </div>
+              <h3>E-Commerce Frontend UI</h3>
+              <p>A conversion-conscious storefront interface that puts products, clarity, and mobile shoppers first.</p>
+              <div class="tags"><span>HTML5</span><span>Flexbox</span><span>Responsive UI</span></div>
               <div class="card-links">
-                <a href="https://abtcommerce.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://abtcommerce.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">03</span>
-              <div class="project-main">
-                <h3>SkillNest Learning Hub</h3>
-                <p>A beginner-friendly digital learning hub with curated courses, lesson milestones, bookmarks, quizzes, and browser-based progress tracking.</p>
-                <div class="tags"><span>HTML5</span><span>Vanilla JavaScript</span><span>localStorage</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">◈</div>
+                <span class="card-number">03</span>
               </div>
+              <h3>SkillNest Learning Hub</h3>
+              <p>A beginner-friendly digital learning hub with curated courses, lesson milestones, bookmarks, quizzes, and browser-based progress tracking.</p>
+              <div class="tags"><span>HTML5</span><span>Vanilla JavaScript</span><span>localStorage</span></div>
               <div class="card-links">
-                <a href="https://skillnest-six.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">&#8599;</span></a>
-                <a href="https://github.com/brightainoo71-web/skillNest" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://skillnest-six.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+                <a href="https://github.com/brightainoo71-web/skillNest" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">04</span>
-              <div class="project-main">
-                <h3>Weather Dashboard</h3>
-                <p>A responsive weather dashboard for checking current conditions and exploring forecast details in a clean, easy-to-read interface.</p>
-                <div class="tags"><span>Weather App</span><span>Responsive UI</span><span>JavaScript</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">☁</div>
+                <span class="card-number">04</span>
               </div>
+              <h3>Weather Dashboard</h3>
+              <p>A responsive weather dashboard for checking current conditions and exploring forecast details in a clean, easy-to-read interface.</p>
+              <div class="tags"><span>Weather App</span><span>Responsive UI</span><span>JavaScript</span></div>
               <div class="card-links">
-                <a href="https://weather-dashboard-pearl-zeta.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">&#8599;</span></a>
-                <a href="https://github.com/brightainoo71-web/Weather-dashboard" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://weather-dashboard-pearl-zeta.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+                <a href="https://github.com/brightainoo71-web/Weather-dashboard" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">05</span>
-              <div class="project-main">
-                <h3>StudyFlow</h3>
-                <p>A study planning and productivity web app for organizing learning workflows.</p>
-                <div class="tags"><span>React</span><span>Vercel</span><span>Productivity</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">✦</div>
+                <span class="card-number">05</span>
               </div>
+              <h3>StudyFlow</h3>
+              <p>A study planning and productivity web app for organizing learning workflows.</p>
+              <div class="tags"><span>React</span><span>Vercel</span><span>Productivity</span></div>
               <div class="card-links">
-                <a href="https://studyflow-psi-two.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">&#8599;</span></a>
-                <a href="https://github.com/brightainoo71-web/studyflow" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://studyflow-psi-two.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+                <a href="https://github.com/brightainoo71-web/studyflow" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">06</span>
-              <div class="project-main">
-                <h3>TextBridge SMS SaaS</h3>
-                <p>A multi-tenant bulk SMS &amp; messaging SaaS platform featuring automated phone normalization, credit ledger, Paystack payments, and campaign analytics.</p>
-                <div class="tags"><span>Python</span><span>Django</span><span>Paystack</span><span>mNotify API</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">✉</div>
+                <span class="card-number">06</span>
               </div>
+              <h3>TextBridge SMS SaaS</h3>
+              <p>A multi-tenant bulk SMS &amp; messaging SaaS platform featuring automated phone normalization, credit ledger, Paystack payments, and campaign analytics.</p>
+              <div class="tags"><span>Python</span><span>Django</span><span>Paystack</span><span>mNotify API</span></div>
               <div class="card-links">
-                <a href="https://textbridge.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://textbridge.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">07</span>
-              <div class="project-main">
-                <h3>Daymark</h3>
-                <p>A native Android scheduling, reminders, and study-planning app featuring custom calendar views, quick-capture reminders, and study progress tracking.</p>
-                <div class="tags"><span>Java</span><span>Android SDK</span><span>Gradle</span><span>Native UI</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">📅</div>
+                <span class="card-number">07</span>
               </div>
+              <h3>Daymark</h3>
+              <p>A native Android scheduling, reminders, and study-planning app featuring custom calendar views, quick-capture reminders, and study progress tracking.</p>
+              <div class="tags"><span>Java</span><span>Android SDK</span><span>Gradle</span><span>Native UI</span></div>
               <div class="card-links">
-                <a href="https://github.com/brightainoo71-web/Daymark" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://github.com/brightainoo71-web/Daymark" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">08</span>
-              <div class="project-main">
-                <h3>ReconAI</h3>
-                <p>An AI-powered invoice and purchase order reconciliation engine with discrepancy detection, split-screen review studio, and accounting exports.</p>
-                <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Zod</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">⚡</div>
+                <span class="card-number">08</span>
               </div>
+              <h3>ReconAI</h3>
+              <p>An AI-powered invoice and purchase order reconciliation engine with discrepancy detection, split-screen review studio, and accounting exports.</p>
+              <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Zod</span></div>
               <div class="card-links">
-                <a href="https://recon-ai-khaki.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">&#8599;</span></a>
-                <a href="https://github.com/brightainoo71-web/recon-ai" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://recon-ai-khaki.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo <span>↗</span></a>
+                <a href="https://github.com/brightainoo71-web/recon-ai" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">09</span>
-              <div class="project-main">
-                <h3>Client Onboarding Automation</h3>
-                <p>An n8n workflow that processes form intake, sends immediate receipt confirmations, generates tailored Terms of Service agreements with AI, and notifies administrators.</p>
-                <div class="tags"><span>n8n</span><span>AI Automation</span><span>JSON Workflow</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">⚙️</div>
+                <span class="card-number">09</span>
               </div>
+              <h3>Client Onboarding Automation</h3>
+              <p>An n8n workflow that processes form intake, sends immediate receipt confirmations, generates tailored Terms of Service agreements with AI, and notifies administrators.</p>
+              <div class="tags"><span>n8n</span><span>AI Automation</span><span>JSON Workflow</span></div>
               <div class="card-links">
-                <a href="https://github.com/brightainoo71-web/client-onboarding-automation" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://github.com/brightainoo71-web/client-onboarding-automation" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">10</span>
-              <div class="project-main">
-                <h3>Smart Assistant Weather Agent</h3>
-                <p>A modular conversational AI agent in n8n powered by Google Gemini, handling general inquiries, math and research, with weather questions delegated to an OpenWeatherMap sub-workflow.</p>
-                <div class="tags"><span>n8n</span><span>Google Gemini</span><span>OpenWeatherMap</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">🤖</div>
+                <span class="card-number">10</span>
               </div>
+              <h3>Smart Assistant Weather Agent</h3>
+              <p>A modular conversational AI agent in n8n powered by Google Gemini, handling general inquiries, math and research, with weather questions delegated to an OpenWeatherMap sub-workflow.</p>
+              <div class="tags"><span>n8n</span><span>Google Gemini</span><span>OpenWeatherMap</span></div>
               <div class="card-links">
-                <a href="https://github.com/brightainoo71-web/n8n-smart-assistant-weather-agent" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://github.com/brightainoo71-web/n8n-smart-assistant-weather-agent" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
 
-            <article class="project-card reveal">
-              <span class="card-number">11</span>
-              <div class="project-main">
-                <h3>RAG Document Assistant</h3>
-                <p>An automated question-answering workflow built with n8n, Pinecone vector database and Google Gemini embeddings, for chatting with Google Drive documents.</p>
-                <div class="tags"><span>n8n</span><span>RAG</span><span>Pinecone</span><span>Gemini</span></div>
+            <article class="card project-card reveal">
+              <div class="card-header">
+                <div class="card-icon" aria-hidden="true">📚</div>
+                <span class="card-number">11</span>
               </div>
+              <h3>RAG Document Assistant</h3>
+              <p>An automated question-answering workflow built with n8n, Pinecone vector database and Google Gemini embeddings, for chatting with Google Drive documents.</p>
+              <div class="tags"><span>n8n</span><span>RAG</span><span>Pinecone</span><span>Gemini</span></div>
               <div class="card-links">
-                <a href="https://github.com/brightainoo71-web/n8n-rag-doc-assistant" target="_blank" rel="noopener noreferrer">GitHub Repo <span aria-hidden="true">&#8599;</span></a>
+                <a href="https://github.com/brightainoo71-web/n8n-rag-doc-assistant" target="_blank" rel="noopener noreferrer">GitHub Repo <span>↗</span></a>
               </div>
             </article>
           </div>
         </div>
       </section>
 
+      <!-- ═══════════ SKILLS ═══════════ -->
       <section class="section skills-section" id="skills">
         <div class="container">
           <div class="section-heading reveal">
-            <p class="section-no">03</p>
-            <h2>Skills</h2>
+            <p class="eyebrow">Expertise</p>
+            <h2>What I Do</h2>
           </div>
           <div class="skills-grid">
             <article class="card skill-card reveal">
+              <div class="skill-icon-wrapper">
+                <span class="skill-emoji">💻</span>
+              </div>
               <h3>Web Development</h3>
               <p>I create fast, responsive websites and web apps that work beautifully on every device.</p>
               <ul>
@@ -265,6 +290,9 @@
               </ul>
             </article>
             <article class="card skill-card reveal">
+              <div class="skill-icon-wrapper">
+                <span class="skill-emoji">🐍</span>
+              </div>
               <h3>Backend &amp; SaaS</h3>
               <p>Building server-side applications and multi-tenant SaaS products businesses can rely on.</p>
               <ul>
@@ -275,6 +303,9 @@
               </ul>
             </article>
             <article class="card skill-card reveal">
+              <div class="skill-icon-wrapper">
+                <span class="skill-emoji">📱</span>
+              </div>
               <h3>Mobile Development</h3>
               <p>Native Android apps with real device features, like Daymark's exact-alarm reminders.</p>
               <ul>
@@ -285,6 +316,9 @@
               </ul>
             </article>
             <article class="card skill-card reveal">
+              <div class="skill-icon-wrapper">
+                <span class="skill-emoji">🤖</span>
+              </div>
               <h3>AI &amp; Automation</h3>
               <p>AI-powered tools and workflow automations that save businesses time.</p>
               <ul>
@@ -295,6 +329,9 @@
               </ul>
             </article>
             <article class="card skill-card reveal">
+              <div class="skill-icon-wrapper">
+                <span class="skill-emoji">☁️</span>
+              </div>
               <h3>Cloud &amp; Deployment</h3>
               <p>Putting websites and apps online so people can actually use them.</p>
               <ul>
@@ -305,6 +342,9 @@
               </ul>
             </article>
             <article class="card skill-card reveal">
+              <div class="skill-icon-wrapper">
+                <span class="skill-emoji">🚀</span>
+              </div>
               <h3>Entrepreneurship &amp; Marketing</h3>
               <p>I apply practical digital strategy to help ideas become clearer, stronger online businesses.</p>
               <ul>
@@ -319,16 +359,18 @@
       </section>
 
 
+      <!-- ═══════════ EDUCATION ═══════════ -->
       <section class="section" id="education">
         <div class="container">
           <div class="section-heading reveal">
-            <p class="section-no">04</p>
-            <h2>Education</h2>
-            <p>Where I studied, and where I am studying now.</p>
+            <p class="eyebrow">Education</p>
+            <h2>Where I'm Learning</h2>
+            <p>The schooling behind the projects above.</p>
           </div>
           <div class="venture-grid">
             <article class="card venture-card reveal">
               <div class="venture-header">
+                <p class="venture-number">🎓</p>
                 <span class="badge badge-active">Jan 2025 – 2028</span>
               </div>
               <h3>Pentecost University, Accra</h3>
@@ -339,6 +381,7 @@
             </article>
             <article class="card venture-card reveal">
               <div class="venture-header">
+                <p class="venture-number">🏫</p>
                 <span class="badge badge-active">Apr 2022 – Sep 2024</span>
               </div>
               <h3>Adisadel College</h3>
@@ -351,12 +394,13 @@
         </div>
       </section>
 
+      <!-- ═══════════ VENTURES ═══════════ -->
       <section class="section ventures-section" id="businesses">
         <div class="container">
           <div class="section-heading reveal">
-            <p class="section-no">05</p>
-            <h2>Businesses &amp; Ventures</h2>
-            <p>Businesses and platforms I run.</p>
+            <p class="eyebrow">Commercial Ventures</p>
+            <h2>My Businesses &amp; Ventures</h2>
+            <p>Active digital businesses and SaaS platforms built, launched, and operated by me.</p>
           </div>
           <div class="venture-grid">
             <article class="card venture-card reveal">
@@ -370,7 +414,7 @@
                 <span>Python</span><span>Django</span><span>Paystack</span><span>mNotify API</span><span>Multi-Tenant</span>
               </div>
               <div class="venture-actions">
-                <a class="button button-primary" href="https://textbridge.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Visit Platform <span aria-hidden="true">&#8599;</span></a>
+                <a class="button button-primary" href="https://textbridge.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Visit Platform <span aria-hidden="true">↗</span></a>
               </div>
             </article>
             <article class="card venture-card reveal">
@@ -384,18 +428,19 @@
                 <span>Next.js</span><span>React</span><span>Tailwind CSS</span><span>WhatsApp Commerce</span>
               </div>
               <div class="venture-actions">
-                <a class="button button-primary" href="https://abtcommerce.vercel.app/" target="_blank" rel="noopener noreferrer">Visit Store <span aria-hidden="true">&#8599;</span></a>
+                <a class="button button-primary" href="https://abtcommerce.vercel.app/" target="_blank" rel="noopener noreferrer">Visit Store <span aria-hidden="true">↗</span></a>
               </div>
             </article>
           </div>
         </div>
       </section>
 
+      <!-- ═══════════ CONTACT ═══════════ -->
       <section class="section contact-section" id="contact">
         <div class="container contact-layout">
           <div class="contact-intro reveal">
-            <p class="section-no">06</p>
-            <h2>Contact</h2>
+            <p class="eyebrow">Let's connect</p>
+            <h2>Get In Touch</h2>
             <p>Have a project, opportunity, or idea to discuss? Send a message and I'll get back to you.</p>
             <div class="social-links">
               <a href="https://github.com/brightainoo71-web" target="_blank" rel="noopener noreferrer" aria-label="Visit my GitHub profile">
@@ -416,7 +461,7 @@
             <label for="name">Name<input id="name" name="name" type="text" placeholder="Your name" required /></label>
             <label for="email">Email<input id="email" name="email" type="email" placeholder="you@example.com" required /></label>
             <label for="message">Message<textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea></label>
-            <button class="button button-primary" type="submit">Send Message</button>
+            <button class="button button-primary" type="submit">Send Message <span aria-hidden="true">→</span></button>
           </form>
         </div>
       </section>
@@ -428,7 +473,7 @@
           <span class="brand-icon">B</span>
           <span class="brand-text">Build<span class="brand-accent">WithBright</span></span>
         </a>
-        <p>© 2026 Ainoo Bright Takyi.</p>
+        <p>© 2026 Ainoo Bright Takyi. Designed &amp; built with&nbsp;💙</p>
         <div class="footer-links">
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
