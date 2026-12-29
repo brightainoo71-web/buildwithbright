@@ -803,3 +803,65 @@ h3 { font-size: 1.3rem; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- Small phones: nothing may exceed the screen ---------- */
+html, body {
+  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+body { overflow-wrap: break-word; }
+img, input, textarea, button { max-width: 100%; }
+
+.hero-layout > *,
+.about-layout > *,
+.contact-layout > *,
+.project-card > *,
+.skills-grid > *,
+.venture-grid > *,
+.footer-content > * { min-width: 0; }
+
+@media (max-width: 639px) {
+  .container { padding-inline: 1.15rem; }
+  .brand { font-size: 1.02rem; }
+  .nav-links { padding: 5.25rem 1.4rem 2rem; }
+  .nav-links a { font-size: 1.65rem; min-height: 48px; }
+
+  h1 { font-size: clamp(2.3rem, 11vw, 3rem); line-height: 1.06; }
+  h2 { font-size: clamp(1.85rem, 8.5vw, 2.3rem); }
+
+  .hero { padding: 2.4rem 0 3.4rem; }
+  .hero-layout { gap: 2.4rem; }
+  .hero-role { font-size: 0.94rem; }
+  .hero-copy { font-size: 1rem; }
+  .hero-actions .button {
+    flex: 1 1 8.25rem;
+    padding-inline: 0.9rem;
+    font-size: 0.92rem;
+  }
+
+  .hero-stats { margin-top: 2.3rem; }
+  .stat { padding-inline: 0.65rem; }
+  .stat-number { font-size: 1.55rem; }
+  .stat-label { font-size: 0.74rem; }
+
+  .profile-frame { width: min(76vw, 320px); }
+  .profile-photo { box-shadow: 10px 10px 0 var(--ochre-soft); }
+  .profile-badge { left: 0.7rem; bottom: 0.7rem; font-size: 0.8rem; }
+
+  .project-card {
+    grid-template-columns: 2.3rem minmax(0, 1fr);
+    column-gap: 0.8rem;
+    padding-inline: 0;
+  }
+  .project-main h3 { font-size: 1.28rem; }
+  .card-links a { padding-inline: 1rem; }
+
+  .venture-header { flex-wrap: wrap; }
+  .badge { white-space: normal; text-align: center; }
+  #businesses .venture-card { padding: 1.8rem 1.35rem; }
+  .skill-card { padding: 1.35rem; }
+  .contact-form { padding: 1.35rem; }
+  .social-links a { padding-inline: 1rem; }
+}
